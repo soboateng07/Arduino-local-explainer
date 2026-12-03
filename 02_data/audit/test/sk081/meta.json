@@ -1,0 +1,13 @@
+{
+  "id": "sk081",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "undeclared",
+  "base": "pot_servo",
+  "file": "sk081.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk081.ino:16:3: error: 'readings' was not declared in this scope",
+  "sha256": "a5a2b2f7c3e26f763caf6e423c07d3b330a796609d929ebb376f7bb3889bf5f2",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

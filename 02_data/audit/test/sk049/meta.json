@@ -1,0 +1,13 @@
+{
+  "id": "sk049",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "buzzer",
+  "file": "sk049.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:buzzer",
+  "demo_diagnostic": "sk049.ino:2:5: error: expected unqualified-id before 'new'",
+  "sha256": "7e3161a5f61619851ba56aed19f04c5d72480a96557c1f08c76e64156966c15c",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

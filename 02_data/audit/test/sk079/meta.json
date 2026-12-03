@@ -1,0 +1,13 @@
+{
+  "id": "sk079",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "servo_sweep",
+  "file": "sk079.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk079.ino:8:13: error: assignment of read-only variable 'SERVO_PIN'",
+  "sha256": "9c6ad43b927712a6583ac712d1f82ae58f6d89ec4b1c550265118112353dd493",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

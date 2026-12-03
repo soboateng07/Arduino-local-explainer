@@ -1,0 +1,12 @@
+{
+  "id": "t6_reassigning_constant",
+  "kind": "c",
+  "category": "I",
+  "error_type": "reassigning a constant",
+  "file": "main.c",
+  "fix_file": "fix.c",
+  "expected_output": "42\n",
+  "sha256": "2b6fd6e22d6834289cada827a3f171def591b66089e8c44e0cd4bb67c90da1fb",
+  "board": null,
+  "source": "Rebuilt from Santos & Becker (2024), section 3.2"
+}

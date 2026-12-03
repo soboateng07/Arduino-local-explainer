@@ -1,0 +1,13 @@
+{
+  "id": "sk042",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "pin_name",
+  "base": "pot_servo",
+  "file": "sk042.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk042.ino:15:3: error: 'POT' was not declared in this scope",
+  "sha256": "d6dd7ad8ae16969c3a059a8617ecb09f2c8f7d57dcd34406e0d8de8ab732cc11",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

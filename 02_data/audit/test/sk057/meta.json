@@ -1,0 +1,13 @@
+{
+  "id": "sk057",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "pot_servo",
+  "file": "sk057.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk057.ino:9:11: error: assignment of read-only variable 'POT_PIN'",
+  "sha256": "d4494f0f97a9a1c8fba020e191d9ac9d7b5a1b2d9b3e9716d4864a7ce044a88d",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

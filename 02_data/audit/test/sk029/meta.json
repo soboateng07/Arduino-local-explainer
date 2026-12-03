@@ -1,0 +1,13 @@
+{
+  "id": "sk029",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "two_leds",
+  "file": "sk029.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:two_leds",
+  "demo_diagnostic": "sk029.ino:8:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "4960ec820075ede0f829b39dde86649c86c9b936a6b4f39aeb5e0a55557a5859",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

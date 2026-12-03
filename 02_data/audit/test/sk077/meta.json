@@ -1,0 +1,13 @@
+{
+  "id": "sk077",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "button_led",
+  "file": "sk077.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:button_led",
+  "demo_diagnostic": "sk077.ino:8:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "c864c271a5d958613483d343e6ca623d482caaeae44a0cf48c95b745572a698b",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

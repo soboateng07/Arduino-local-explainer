@@ -1,0 +1,13 @@
+{
+  "id": "sk038",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "analog_print",
+  "file": "sk038.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk038.ino:10:3: error: expected initializer before 'sensorValue'",
+  "sha256": "30551312846c7bbf161da1af8b6560531c49f7ec3bec24b514b78d8b9cb2edd6",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

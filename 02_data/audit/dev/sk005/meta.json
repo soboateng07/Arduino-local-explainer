@@ -1,0 +1,13 @@
+{
+  "id": "sk005",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "pin_name",
+  "base": "button_led",
+  "file": "sk005.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:button_led",
+  "demo_diagnostic": "sk005.ino:13:3: error: 'BUTTON' was not declared in this scope",
+  "sha256": "b87520c9f0b3ff45b076470a732eb7ae4f31ae76cab9d12a77a7bbea99c5352a",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

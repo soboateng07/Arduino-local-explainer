@@ -1,0 +1,13 @@
+{
+  "id": "sk009",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "button_led",
+  "file": "sk009.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:button_led",
+  "demo_diagnostic": "sk009.ino:6:14: error: assignment of read-only variable 'BUTTON_PIN'",
+  "sha256": "97100d4176c21855675213cdaaec95344d6f68d70f18b5b272eac484ae4d3b7e",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

@@ -1,0 +1,14 @@
+name,label,type,range,reverse,attention_key,critical,source
+consent1,I am a first-year student in this lab and I am 18 years or older,yes_no,0-1,no,,yes,Lab consent page (Appendix Q1)
+consent2,I have read the information above and I understand what the session involves,yes_no,0-1,no,,yes,Lab consent page
+consent3,Taking part is voluntary and I may stop at any time without giving a reason,yes_no,0-1,no,,yes,Lab consent page
+consent4,My records are anonymous and published results report them only in summary form,yes_no,0-1,no,,yes,Lab consent page
+consent5,I agree to take part in this study,yes_no,0-1,no,,yes,Lab consent page
+share6,Optional: anonymised records may be shared through a controlled-access research data archive,yes_no,0-1,no,,no,Lab consent page
+q_easy,The message was easy to understand,likert5,1-5,no,,yes,Santos & Becker (2024) Fig 4 (word for word)
+q_understand,The message helped me understand what was wrong with the code,likert5,1-5,no,,yes,Santos & Becker (2024) Fig 4
+q_fix,The message helped me fix the code,likert5,1-5,no,,yes,Santos & Becker (2024) Fig 4
+q_useful,The message was useful for fixing the problem,likert5,1-5,no,,yes,Santos & Becker (2024) Fig 4
+length,The length of the message was (way too short to way too long),single5,1-5,no,,no,Santos & Becker (2024) section 4.2
+attention_q,"Attention check, asked once per session after sketch 3: please tick Disagree (2). Blank on other rows",likert5,1-5,no,2,no,Team-written
+exp_band,Programming experience before this course,single3,1-3,no,,no,Bands as in Santos & Becker (2024) section 3.3

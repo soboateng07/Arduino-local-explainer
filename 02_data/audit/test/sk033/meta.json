@@ -1,0 +1,13 @@
+{
+  "id": "sk033",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "blink",
+  "file": "sk033.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk033.ino:6:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "1717614e11b8c29ddd7ae8a98aba0cca0de05d501637fe49b7bb64b92ad5024f",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

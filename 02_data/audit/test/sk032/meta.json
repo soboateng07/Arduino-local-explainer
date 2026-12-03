@@ -1,0 +1,13 @@
+{
+  "id": "sk032",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "pot_servo",
+  "file": "sk032.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk032.ino:12:1: error: expected ';' before '}' token",
+  "sha256": "5adf9c40f448494c190a68ccd8c59c32195be55d2635bcbaaca652b6cee613ed",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

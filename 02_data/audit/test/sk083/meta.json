@@ -1,0 +1,13 @@
+{
+  "id": "sk083",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "two_leds",
+  "file": "sk083.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:two_leds",
+  "demo_diagnostic": "sk083.ino:10:1: error: expected ';' before '}' token",
+  "sha256": "0a305ed39ef3ce458dd1393d65d356836af6f0aee0f2e022d2c2097a90ff4cea",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

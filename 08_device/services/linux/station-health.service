@@ -1,0 +1,16 @@
+# systemd user unit: starts the health logger when the station laptop logs in.
+# Install:  mkdir -p ~/.config/systemd/user && cp station-health.service ~/.config/systemd/user/
+#           systemctl --user daemon-reload && systemctl --user enable --now station-health
+# CHECK: edit the repository path and the station ID (ST1, ST2) for each laptop.
+[Unit]
+Description=Station health logger (no user data)
+After=default.target
+
+[Service]
+WorkingDirectory=%h/arduino-local-explainer
+ExecStart=%h/arduino-local-explainer/.venv/bin/python 08_device/station/health_logger.py --db 02_data/human/station.sqlite --station ST1 --every 30
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

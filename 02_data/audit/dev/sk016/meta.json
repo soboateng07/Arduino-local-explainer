@@ -1,0 +1,13 @@
+{
+  "id": "sk016",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "undeclared",
+  "base": "blink",
+  "file": "sk016.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk016.ino:12:3: error: 'ledstates' was not declared in this scope",
+  "sha256": "53b68969c07fccfc123d62235c38c8e210c34b783dfc4c1d2bc55a848a980806",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

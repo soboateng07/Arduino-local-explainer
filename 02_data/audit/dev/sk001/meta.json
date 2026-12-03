@@ -1,0 +1,13 @@
+{
+  "id": "sk001",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "blink",
+  "file": "sk001.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk001.ino:5:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "1cbebf67636996384a2b1fd99b0adb67edc7fcab8abe86f348debbce9d08da23",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

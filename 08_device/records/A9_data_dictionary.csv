@@ -1,0 +1,21 @@
+table,field,type,meaning,allowed_values,private
+attempts,attempt_id,text,One attempt at one task,unique,no
+attempts,student_id,text,Study ID only,pattern A to ZZZ then digits (S001),yes (link to session time)
+attempts,task_id,text,Task sketch,T1 to T6,no
+attempts,category,text,Error category,B or I,no
+attempts,condition,text,Explanation shown,L2 or MAIN or EXPERT,no
+attempts,position,integer,Order in the session,1 to 6,no
+attempts,phase,text,Phase tag,alpha or beta or measure,no
+attempts,t_start,real,Editor opened (s since epoch),station clock,no
+attempts,t_end,real,Fix accepted or skip or time-out,at least t_start,no
+attempts,outcome,text,How the attempt ended,fixed or skipped or timeout,no
+attempts,compile_events,integer,Compiles in the attempt,0 or more,no
+attempts,help_calls,integer,Times the student asked the instructor,0 or more,no
+attempts,build_version,text,Frozen station build tag,for example v1.0-frozen,no
+health,ts,real,Sample time,station clock,no
+health,phase,text,Phase tag,alpha or beta or measure,no
+health,station,text,Station ID,ST1 or ST2,no
+health,cpu_temp_c,real,Highest CPU sensor reading,blank if not readable,no
+health,load_1m,real,One-minute load,0 or more,no
+health,ram_used_mb,real,RAM in use,0 or more,no
+health,note,text,Throttling note,blank or possible throttling or frequency not readable,no

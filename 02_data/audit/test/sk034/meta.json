@@ -1,0 +1,13 @@
+{
+  "id": "sk034",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "undeclared",
+  "base": "servo_sweep",
+  "file": "sk034.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk034.ino:15:3: error: 'angles' was not declared in this scope",
+  "sha256": "0416b74dde0b868cd0f4354f2c05bea0df03edc7d69368ed9127e5a0ea32a3cb",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

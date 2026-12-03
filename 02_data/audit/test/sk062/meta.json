@@ -1,0 +1,13 @@
+{
+  "id": "sk062",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "analog_print",
+  "file": "sk062.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk062.ino:7:1: error: expected ';' before '}' token",
+  "sha256": "8fb6a2e62429c7e2ba4693afbb902c0784ec5223f8d51f61aa207a4a63cf4fd4",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

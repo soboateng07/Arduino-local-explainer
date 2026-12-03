@@ -1,0 +1,13 @@
+{
+  "id": "sk068",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "analog_print",
+  "file": "sk068.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk068.ino:2:5: error: expected unqualified-id before 'new'",
+  "sha256": "24f3d4a1bca2590ef2a2152552d573d937be1e90ccb6943f3fb8d1180abc37f0",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

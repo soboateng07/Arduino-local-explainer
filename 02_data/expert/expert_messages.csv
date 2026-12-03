@@ -1,0 +1,88 @@
+item,message,fix_line,fix_text
+sk000,DEMO expert message for a const_reassign error.,5,
+sk001,DEMO expert message for a builtin_tx error.,5,
+sk002,DEMO expert message for a serial1 error.,5,  Serial.begin(9600);
+sk003,DEMO expert message for a pin_a6 error.,1,const int TEMP_PIN = A1;
+sk004,DEMO expert message for a builtin_tx error.,6,
+sk005,DEMO expert message for a pin_name error.,13,  buttonState = digitalRead(BUTTON_PIN);
+sk006,DEMO expert message for a pin_name error.,8,  arm.attach(SERVO_PIN);
+sk007,DEMO expert message for a undeclared error.,14,  if (brightness <= 0 || brightness >= 255) {
+sk008,DEMO expert message for a keyword error.,6,int reading = 0;
+sk009,DEMO expert message for a const_reassign error.,6,
+sk010,DEMO expert message for a builtin_tx error.,6,
+sk011,DEMO expert message for a semicolon error.,8,"  Serial.println(""OK:fade"");"
+sk012,DEMO expert message for a keyword error.,4,int phase = 0;
+sk013,DEMO expert message for a builtin_tx error.,5,
+sk014,DEMO expert message for a undeclared error.,15,"  digitalWrite(RIGHT_PIN, 1 - count % 2);"
+sk015,DEMO expert message for a builtin_tx error.,5,
+sk016,DEMO expert message for a undeclared error.,12,"  digitalWrite(LED_PIN, ledState);"
+sk017,DEMO expert message for a undeclared error.,18,  phase = (phase + 1) % 3;
+sk018,DEMO expert message for a lib_api error.,9,  pointer.attach(SERVO_PIN);
+sk019,DEMO expert message for a open_brace error.,12,void loop() {
+sk020,DEMO expert message for a semicolon error.,6,"  Serial.println(""OK:temperature"");"
+sk021,DEMO expert message for a const_reassign error.,6,
+sk022,DEMO expert message for a semicolon error.,10,"  Serial.println(""OK:servo_sweep"");"
+sk023,DEMO expert message for a serial1 error.,7,  Serial.begin(9600);
+sk024,DEMO expert message for a open_brace error.,10,void loop() {
+sk025,DEMO expert message for a undeclared error.,11,  Serial.println(sensorValue);
+sk026,DEMO expert message for a open_brace error.,14,void loop() {
+sk027,DEMO expert message for a const_reassign error.,5,
+sk028,DEMO expert message for a undeclared error.,11,"  tone(BUZZER_PIN, noteHz, 200);"
+sk029,DEMO expert message for a serial1 error.,8,  Serial.begin(9600);
+sk030,DEMO expert message for a builtin_tx error.,6,
+sk031,DEMO expert message for a semicolon error.,7,"  Serial.println(""OK:blink"");"
+sk032,DEMO expert message for a semicolon error.,11,"  Serial.println(""OK:pot_servo"");"
+sk033,DEMO expert message for a serial1 error.,6,  Serial.begin(9600);
+sk034,DEMO expert message for a undeclared error.,15,  arm.write(angle);
+sk035,DEMO expert message for a const_reassign error.,6,
+sk036,DEMO expert message for a pin_name error.,14,"  digitalWrite(LEFT_PIN, count % 2);"
+sk037,DEMO expert message for a serial1 error.,10,  Serial.begin(9600);
+sk038,DEMO expert message for a open_brace error.,9,void loop() {
+sk039,DEMO expert message for a semicolon error.,11,"  Serial.println(""OK:traffic"");"
+sk040,DEMO expert message for a pin_a6 error.,3,const int POT_PIN = A0;
+sk041,DEMO expert message for a pin_name error.,10,  int raw = analogRead(TEMP_PIN);
+sk042,DEMO expert message for a pin_name error.,15,  reading = analogRead(POT_PIN);
+sk043,DEMO expert message for a semicolon error.,9,"  Serial.println(""OK:button_led"");"
+sk044,DEMO expert message for a serial1 error.,10,  Serial.begin(9600);
+sk045,DEMO expert message for a serial1 error.,6,  Serial.begin(9600);
+sk046,DEMO expert message for a serial1 error.,9,  Serial.begin(9600);
+sk047,DEMO expert message for a undeclared error.,14,"  digitalWrite(LED_PIN, buttonState == LOW ? HIGH : LOW);"
+sk048,DEMO expert message for a open_brace error.,10,void loop() {
+sk049,DEMO expert message for a keyword error.,2,int noteHz = 440;
+sk050,DEMO expert message for a const_reassign error.,7,
+sk051,DEMO expert message for a keyword error.,2,int ledState = LOW;
+sk052,DEMO expert message for a open_brace error.,11,void loop() {
+sk053,DEMO expert message for a builtin_tx error.,5,
+sk054,DEMO expert message for a builtin_tx error.,8,
+sk055,DEMO expert message for a keyword error.,2,float celsius = 0.0;
+sk056,DEMO expert message for a open_brace error.,13,void loop() {
+sk057,DEMO expert message for a const_reassign error.,9,
+sk058,DEMO expert message for a pin_name error.,11,"  tone(BUZZER_PIN, noteHz, 200);"
+sk059,DEMO expert message for a pin_name error.,12,"  digitalWrite(LED_PIN, ledState);"
+sk060,DEMO expert message for a undeclared error.,12,  Serial.println(celsius);
+sk061,DEMO expert message for a const_reassign error.,5,
+sk062,DEMO expert message for a semicolon error.,6,"  Serial.println(""OK:analog_print"");"
+sk063,DEMO expert message for a lib_header error.,1,#include <Servo.h>
+sk064,DEMO expert message for a open_brace error.,12,void loop() {
+sk065,DEMO expert message for a open_brace error.,14,void loop() {
+sk066,DEMO expert message for a keyword error.,5,int angle = 0;
+sk067,DEMO expert message for a open_brace error.,9,void loop() {
+sk068,DEMO expert message for a keyword error.,2,int sensorValue = 0;
+sk069,DEMO expert message for a pin_a6 error.,1,const int SENSOR_PIN = A0;
+sk070,DEMO expert message for a serial1 error.,5,  Serial.begin(9600);
+sk071,DEMO expert message for a pin_name error.,15,"  digitalWrite(RED_PIN, phase == 0);"
+sk072,DEMO expert message for a semicolon error.,7,"  Serial.println(""OK:buzzer"");"
+sk073,DEMO expert message for a builtin_tx error.,7,
+sk074,DEMO expert message for a lib_api error.,8,  arm.attach(SERVO_PIN);
+sk075,DEMO expert message for a builtin_tx error.,9,
+sk076,DEMO expert message for a pin_name error.,10,  sensorValue = analogRead(SENSOR_PIN);
+sk077,DEMO expert message for a serial1 error.,8,  Serial.begin(9600);
+sk078,DEMO expert message for a keyword error.,3,int count = 0;
+sk079,DEMO expert message for a const_reassign error.,8,
+sk080,DEMO expert message for a lib_header error.,1,#include <Servo.h>
+sk081,DEMO expert message for a undeclared error.,16,"  pointer.write(map(reading, 0, 1023, 0, 179));"
+sk082,DEMO expert message for a keyword error.,3,int buttonState = 0;
+sk083,DEMO expert message for a semicolon error.,9,"  Serial.println(""OK:two_leds"");"
+sk084,DEMO expert message for a const_reassign error.,5,
+sk085,DEMO expert message for a keyword error.,2,int brightness = 0;
+sk086,DEMO expert message for a pin_name error.,12,"  analogWrite(LED_PIN, brightness);"

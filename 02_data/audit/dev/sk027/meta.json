@@ -1,0 +1,13 @@
+{
+  "id": "sk027",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "buzzer",
+  "file": "sk027.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:buzzer",
+  "demo_diagnostic": "sk027.ino:5:14: error: assignment of read-only variable 'BUZZER_PIN'",
+  "sha256": "930a7b7445297ebd4faf2cd00f9fe8f4054251e57ba8692fee33bbba14af63aa",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

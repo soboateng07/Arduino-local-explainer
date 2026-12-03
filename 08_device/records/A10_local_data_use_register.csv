@@ -1,0 +1,6 @@
+dataset,kind,collected_by,script,only_role,feeds,never_used_for,phase_rule,consent_basis
+Station health rows,S (system logs),health_logger.py,13_cost.py,Cost and reliability notes,Table 4 (cost) and alpha or beta defect notes,Training or tuning or evaluation of replies,measure rows only in Table 4,No user data in this table
+Model latency and token counts,S (system logs),05_explain.py and the panel,13_cost.py,Cost per reply,Table 4 (cost),Training or tuning,measure build only,No user data
+Attempt rows,U (user-end data),station_log.py,10_import_station.py then 11_trial_analysis.py,Evaluation of RQ1,Table 3 and Figure 2,Training or tuning or prompt changes,measure rows only. Alpha and beta never in results,Student consent boxes 1 to 5
+Student questionnaire,U (user-end data),File 07 on the station,09_import_survey.py,Supporting outcome beside RQ1,Supporting table,Training or tuning,measure sessions only,Student consent boxes 1 to 5
+Instructor ratings,L (labels),File 08,08_ratings_agreement.py,Evaluation of RQ2,Table 2 and agreement,Training or tuning or prompt choice,ratings on the frozen test split only,Instructor consent boxes 1 to 5

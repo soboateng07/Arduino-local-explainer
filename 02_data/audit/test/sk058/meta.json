@@ -1,0 +1,13 @@
+{
+  "id": "sk058",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "pin_name",
+  "base": "buzzer",
+  "file": "sk058.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:buzzer",
+  "demo_diagnostic": "sk058.ino:11:3: error: 'BUZZER' was not declared in this scope",
+  "sha256": "94224f8abdaa4d69bff245ea309eeb978bd21dfd0b897a1a57c1b044d3cea23f",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

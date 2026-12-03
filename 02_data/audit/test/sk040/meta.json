@@ -1,0 +1,13 @@
+{
+  "id": "sk040",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "pin_a6",
+  "base": "pot_servo",
+  "file": "sk040.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk040.ino:3:23: error: 'A6' was not declared in this scope",
+  "sha256": "b2eb886812bc55b169b8adf6a470597bbcf81ac1d832e0922e37b338f72c0c03",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

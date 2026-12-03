@@ -1,0 +1,13 @@
+{
+  "id": "sk004",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "fade",
+  "file": "sk004.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:fade",
+  "demo_diagnostic": "sk004.ino:6:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "d72c2efe9cbbf1f52980640a2b96e20de6734abf6b7b8ac0020d533092cccd96",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

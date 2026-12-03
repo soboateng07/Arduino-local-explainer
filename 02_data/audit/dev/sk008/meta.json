@@ -1,0 +1,13 @@
+{
+  "id": "sk008",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "pot_servo",
+  "file": "sk008.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk008.ino:6:5: error: expected unqualified-id before 'new'",
+  "sha256": "d1e582f5d88907ce926db44973feb8c583227f9faba046401a7c18bba06393d7",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

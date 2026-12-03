@@ -1,0 +1,13 @@
+{
+  "id": "sk072",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "buzzer",
+  "file": "sk072.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:buzzer",
+  "demo_diagnostic": "sk072.ino:8:1: error: expected ';' before '}' token",
+  "sha256": "723dc9c70e44d17eac7c79153dc9f744efc1c476ea58854ff194133cfb322090",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

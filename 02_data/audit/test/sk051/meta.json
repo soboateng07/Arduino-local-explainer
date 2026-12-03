@@ -1,0 +1,13 @@
+{
+  "id": "sk051",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "blink",
+  "file": "sk051.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk051.ino:2:5: error: expected unqualified-id before 'new'",
+  "sha256": "f06f6d1d9ae104c41a9b87a00f5dc19c9c591bad6d7ac5ce598773a05e4802c3",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "t2_const_instead_of_define",
+  "kind": "c",
+  "category": "I",
+  "error_type": "#const instead of #define (from Figure 1c)",
+  "file": "main.c",
+  "fix_file": "fix.c",
+  "expected_output": "The area of the circle is: 4.0\n",
+  "sha256": "706c14dbb936f436ccbd774c03dfec4056dad7969aa278277423010ddd2a9c5d",
+  "board": null,
+  "source": "Rebuilt from Santos & Becker (2024), section 3.2"
+}

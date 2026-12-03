@@ -1,0 +1,13 @@
+{
+  "id": "sk047",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "undeclared",
+  "base": "button_led",
+  "file": "sk047.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:button_led",
+  "demo_diagnostic": "sk047.ino:14:3: error: 'buttonstates' was not declared in this scope",
+  "sha256": "2d516b7a9668d1b676324d29a1415ab24530b4e68947e541f0d708e69436f23c",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

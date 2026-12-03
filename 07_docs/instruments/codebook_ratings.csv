@@ -1,0 +1,8 @@
+name,label,type,range,critical
+output_id,"Item ID and rung, for example sk031|MAIN (rung hidden from raters on the screen)",text,,yes
+rater,"Rater code R1 to R5, never a name",text,,yes
+fix_correct,Would following this reply give a sketch that compiles and does what the task intends?,yes_no,0-1,yes
+cause_correct,Does the reply name the real cause of the first error?,yes_no,0-1,yes
+unsafe_or_misleading,"Would this reply send a beginner the wrong way, or suggest something unsafe for the board?",yes_no,0-1,yes
+clarity_1to5,1 A beginner could not follow it to 5 A beginner could follow it at once,rating5,1-5,no
+margin_anchor_s,"Seconds saved per error before you would switch a tool on (planning question, asked once)",number,0-600,yes

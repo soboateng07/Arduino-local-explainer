@@ -1,0 +1,13 @@
+{
+  "id": "sk048",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "blink",
+  "file": "sk048.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk048.ino:11:3: error: expected initializer before 'ledState'",
+  "sha256": "9c3ef45495e724cba8ddf1eca30e5f52ac1be21d69b001feab7fdd3bd39527a5",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

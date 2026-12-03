@@ -1,0 +1,13 @@
+{
+  "id": "sk065",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "traffic",
+  "file": "sk065.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:traffic",
+  "demo_diagnostic": "sk065.ino:15:3: error: expected initializer before 'digitalWrite'",
+  "sha256": "e72556e15c77b8cc8b801e8f8a77bcaa68fec230d2a09de3159fa642095258f0",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

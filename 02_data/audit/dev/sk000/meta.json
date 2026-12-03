@@ -1,0 +1,13 @@
+{
+  "id": "sk000",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "temperature",
+  "file": "sk000.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk000.ino:5:12: error: assignment of read-only variable 'TEMP_PIN'",
+  "sha256": "99a226c954842865d8d314641c31b24222d0f30ce23953495aedc1c75736cdfb",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

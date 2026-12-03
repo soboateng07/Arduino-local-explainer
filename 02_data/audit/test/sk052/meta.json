@@ -1,0 +1,13 @@
+{
+  "id": "sk052",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "fade",
+  "file": "sk052.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:fade",
+  "demo_diagnostic": "sk052.ino:12:3: error: expected initializer before 'analogWrite'",
+  "sha256": "5f27cf535dec672c6f3f2347de6c272d98598d2cdb4ed95a060797cc451975d2",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

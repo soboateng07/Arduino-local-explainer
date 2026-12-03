@@ -1,0 +1,13 @@
+{
+  "id": "sk050",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "traffic",
+  "file": "sk050.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:traffic",
+  "demo_diagnostic": "sk050.ino:7:11: error: assignment of read-only variable 'RED_PIN'",
+  "sha256": "49f4ee30e58fce0b367b3ca835409a3c24e4105fa9ec03542e85aa41e5803cfa",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

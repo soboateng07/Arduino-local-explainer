@@ -1,0 +1,13 @@
+{
+  "id": "sk039",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "traffic",
+  "file": "sk039.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:traffic",
+  "demo_diagnostic": "sk039.ino:12:1: error: expected ';' before '}' token",
+  "sha256": "88910a5337caa8f6a24c3b08255dcc35c6a83391ea1fab7a6cf46dac86580f72",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

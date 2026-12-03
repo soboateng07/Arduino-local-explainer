@@ -1,0 +1,12 @@
+{
+  "id": "t1_flipped_assignment",
+  "kind": "c",
+  "category": "I",
+  "error_type": "flipped assignment",
+  "file": "main.c",
+  "fix_file": "fix.c",
+  "expected_output": "5\n",
+  "sha256": "d901a9d40f0f7d3d697ab56fe520aafbe5a6f9547ba8024efad3ab3b67ae7d23",
+  "board": null,
+  "source": "Rebuilt from Santos & Becker (2024), section 3.2"
+}

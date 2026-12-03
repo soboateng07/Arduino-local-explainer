@@ -1,0 +1,13 @@
+{
+  "id": "sk054",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "servo_sweep",
+  "file": "sk054.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk054.ino:8:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "ffb7045312d6f2a81433f606483ec5c18dec8bfa7eb9f98f00dcf04c1aa49c45",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

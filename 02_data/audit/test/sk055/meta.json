@@ -1,0 +1,13 @@
+{
+  "id": "sk055",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "temperature",
+  "file": "sk055.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk055.ino:2:5: error: expected unqualified-id before 'new'",
+  "sha256": "22a933e980b9c66b617bafa5155cdeb636d3c16de7b375612197b31fd7838396",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

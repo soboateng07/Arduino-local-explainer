@@ -1,0 +1,13 @@
+{
+  "id": "sk025",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "undeclared",
+  "base": "analog_print",
+  "file": "sk025.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk025.ino:11:3: error: 'sensorvalues' was not declared in this scope",
+  "sha256": "2aa3d9f049f353fb1dfae9e9335750d4c9badd1585aac6891a52fcfdc0076078",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

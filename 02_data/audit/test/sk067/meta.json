@@ -1,0 +1,13 @@
+{
+  "id": "sk067",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "temperature",
+  "file": "sk067.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk067.ino:10:3: error: expected initializer before 'int'",
+  "sha256": "32b6bda50b2cd671725bc8ca7d4979ec8eefb0ceec553306fcebea26d25db1ce",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

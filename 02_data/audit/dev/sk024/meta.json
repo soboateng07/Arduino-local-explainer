@@ -1,0 +1,13 @@
+{
+  "id": "sk024",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "buzzer",
+  "file": "sk024.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:buzzer",
+  "demo_diagnostic": "sk024.ino:11:3: error: expected initializer before 'tone'",
+  "sha256": "ed1fe43cda0606f5a9d629115057f3a8783378169bdd9a875be331c909ef208d",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

@@ -1,0 +1,4 @@
+# Optional extras
+psutil>=5.9          # shows RAM in 00_check_env.py and the device health logger
+krippendorff>=0.6    # reference implementation used by one statistics test
+pyserial>=3.5        # board-behaviour check over USB serial (real mode, 08_device)

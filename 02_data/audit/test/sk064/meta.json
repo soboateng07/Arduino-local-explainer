@@ -1,0 +1,13 @@
+{
+  "id": "sk064",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "button_led",
+  "file": "sk064.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:button_led",
+  "demo_diagnostic": "sk064.ino:13:3: error: expected initializer before 'buttonState'",
+  "sha256": "1838e4731c3dce1cc25ac409904b0566532a89ee4b74e467c392c47ee56a5243",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

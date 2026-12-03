@@ -1,0 +1,1 @@
+date,station,phase,mains_ok,battery_charged,clock_gap_s,ollama_answers,arduino_cli_ok,network_off,board_seen_on_port,health_logger_running,checked_by

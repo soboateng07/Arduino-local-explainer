@@ -1,0 +1,13 @@
+{
+  "id": "sk013",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "analog_print",
+  "file": "sk013.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk013.ino:5:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "4be0f9d0a85dc0952732431a492a4114a464e8b36b64ceaddc84288f100245e5",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

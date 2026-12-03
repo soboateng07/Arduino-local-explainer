@@ -1,0 +1,13 @@
+{
+  "id": "sk011",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "fade",
+  "file": "sk011.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:fade",
+  "demo_diagnostic": "sk011.ino:9:1: error: expected ';' before '}' token",
+  "sha256": "f4ff991da160331134923afc959850e0bbc20bdd3506ec1ba9b16ff9158499c9",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

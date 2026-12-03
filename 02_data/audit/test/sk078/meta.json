@@ -1,0 +1,13 @@
+{
+  "id": "sk078",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "two_leds",
+  "file": "sk078.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:two_leds",
+  "demo_diagnostic": "sk078.ino:3:5: error: expected unqualified-id before 'new'",
+  "sha256": "2e3c1c6d36be42f3b612694512807aec1114f1773606769c1a7b7a9bd5c87b1e",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

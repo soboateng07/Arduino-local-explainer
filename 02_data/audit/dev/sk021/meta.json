@@ -1,0 +1,13 @@
+{
+  "id": "sk021",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "fade",
+  "file": "sk021.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:fade",
+  "demo_diagnostic": "sk021.ino:6:11: error: assignment of read-only variable 'LED_PIN'",
+  "sha256": "3b881fdd7fbfb57854e384632129350325067f27f0f64434a011a8369ccd2410",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

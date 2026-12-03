@@ -1,0 +1,13 @@
+{
+  "id": "sk035",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "two_leds",
+  "file": "sk035.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:two_leds",
+  "demo_diagnostic": "sk035.ino:6:12: error: assignment of read-only variable 'LEFT_PIN'",
+  "sha256": "60235b0f1bc5c921ee4b1b5b18a90d810298b4bfa984a20d2eff4b406bddc96b",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

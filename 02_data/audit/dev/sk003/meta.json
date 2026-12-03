@@ -1,0 +1,13 @@
+{
+  "id": "sk003",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "pin_a6",
+  "base": "temperature",
+  "file": "sk003.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk003.ino:1:23: error: 'A6' was not declared in this scope",
+  "sha256": "c06619290edbf4a6feca0b76d93109c8c6df28ad9d0c4d5c742f390898ebfc2c",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

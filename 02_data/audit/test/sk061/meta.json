@@ -1,0 +1,13 @@
+{
+  "id": "sk061",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "analog_print",
+  "file": "sk061.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk061.ino:5:14: error: assignment of read-only variable 'SENSOR_PIN'",
+  "sha256": "c59d408c6cdfbf6eb0a9fc66d281836c72d58d7f9ad3084ee4a5c3e8fb7ae6c2",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

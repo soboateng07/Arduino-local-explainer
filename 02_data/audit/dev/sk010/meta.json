@@ -1,0 +1,13 @@
+{
+  "id": "sk010",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "two_leds",
+  "file": "sk010.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:two_leds",
+  "demo_diagnostic": "sk010.ino:6:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "bc387366cd378bc24e0e62aedd76cc7f5092dbe539d1594cf0a75b0a585328cd",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

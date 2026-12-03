@@ -1,0 +1,13 @@
+{
+  "id": "sk070",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "analog_print",
+  "file": "sk070.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:analog_print",
+  "demo_diagnostic": "sk070.ino:5:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "21ce95552c5edb2d109f1888ddb2058d27d6c6339734f3a8dd49e688a259ee5c",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

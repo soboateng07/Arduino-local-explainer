@@ -1,0 +1,13 @@
+{
+  "id": "sk031",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "blink",
+  "file": "sk031.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk031.ino:8:1: error: expected ';' before '}' token",
+  "sha256": "61c1725c99a91dc433a8d58861c3cbb5ba8913f01952220987692cfbfaeae8c4",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

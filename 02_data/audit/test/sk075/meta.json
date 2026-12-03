@@ -1,0 +1,13 @@
+{
+  "id": "sk075",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "pot_servo",
+  "file": "sk075.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk075.ino:9:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "47515ff31d0d4f4dbdbc284c11918f349a9063e87773b3ee9c04211eb4ccca5f",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

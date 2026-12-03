@@ -1,0 +1,31 @@
+# PRIVATE: never pushed
+00_admin/*
+!00_admin/README.md
+02_data/human/*
+!02_data/human/README.md
+02_data/raw/*
+!02_data/raw/README.md
+02_data/interim/
+05_experiments/cache/
+*.sqlite
+*.sqlite3
+*consent*
+*rater*sheet*
+ratings*.csv
+survey_export*.csv
+# keys and environments
+.env
+*.key
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+# demo outputs: delete before the real run
+06_results/tables/*
+06_results/figures/*
+05_experiments/logs/*
+!06_results/tables/.gitkeep
+!06_results/figures/.gitkeep
+!05_experiments/logs/.gitkeep
+# templates hold headers only and are committed
+!07_docs/templates/*.csv

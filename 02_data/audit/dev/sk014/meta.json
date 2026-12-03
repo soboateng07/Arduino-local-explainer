@@ -1,0 +1,13 @@
+{
+  "id": "sk014",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "undeclared",
+  "base": "two_leds",
+  "file": "sk014.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:two_leds",
+  "demo_diagnostic": "sk014.ino:15:3: error: 'counts' was not declared in this scope",
+  "sha256": "acc782ff34abc0f74c72dc98b3819d993a9def97f389b16c38cb6d8fcdd75590",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

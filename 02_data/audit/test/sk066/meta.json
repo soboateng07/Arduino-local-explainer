@@ -1,0 +1,13 @@
+{
+  "id": "sk066",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "servo_sweep",
+  "file": "sk066.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk066.ino:5:5: error: expected unqualified-id before 'new'",
+  "sha256": "0707096130330d05d70ce0da28f577f17cdf3ef407161176ac299db6b1c04197",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

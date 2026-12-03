@@ -1,0 +1,13 @@
+{
+  "id": "sk046",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "servo_sweep",
+  "file": "sk046.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk046.ino:9:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "8601fc2042233f57fbe128008b17bfcfc83c0648cc191826bfdcab825eb6a738",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sk084",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "const_reassign",
+  "base": "blink",
+  "file": "sk084.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:blink",
+  "demo_diagnostic": "sk084.ino:5:11: error: assignment of read-only variable 'LED_PIN'",
+  "sha256": "22f266d8583aae2eb34904e490af90f6ad0cc21a8dd95ad27589da46705ae33d",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

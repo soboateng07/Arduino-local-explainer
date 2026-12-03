@@ -1,0 +1,13 @@
+{
+  "id": "sk012",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "traffic",
+  "file": "sk012.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:traffic",
+  "demo_diagnostic": "sk012.ino:4:5: error: expected unqualified-id before 'new'",
+  "sha256": "027fdc5109e3b51583dfb4c33921037f77182da730a9e3615f24296a8fbc8410",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

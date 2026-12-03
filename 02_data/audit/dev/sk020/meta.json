@@ -1,0 +1,13 @@
+{
+  "id": "sk020",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "semicolon",
+  "base": "temperature",
+  "file": "sk020.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk020.ino:7:1: error: expected ';' before '}' token",
+  "sha256": "fc53d9bf38edf40ac9a887ee62eb8916f7310c8ef71ff5d4b21104351fed3d10",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

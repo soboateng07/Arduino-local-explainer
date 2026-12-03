@@ -1,0 +1,13 @@
+{
+  "id": "sk074",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "lib_api",
+  "base": "servo_sweep",
+  "file": "sk074.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk074.ino:8:7: error: 'class Servo' has no member named 'connect'",
+  "sha256": "80ea87c9c4070cea1c1e60ec4c5ed97698201f2c04e3498a18bdcf58391d1334",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

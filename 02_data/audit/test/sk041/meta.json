@@ -1,0 +1,13 @@
+{
+  "id": "sk041",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "pin_name",
+  "base": "temperature",
+  "file": "sk041.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk041.ino:10:3: error: 'TEMP' was not declared in this scope",
+  "sha256": "97f4a44eedce1676a7a01ed7fbc705b6d33841439a2554088860080e0d81dc7e",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

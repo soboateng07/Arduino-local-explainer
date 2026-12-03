@@ -1,0 +1,13 @@
+{
+  "id": "sk085",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "keyword",
+  "base": "fade",
+  "file": "sk085.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:fade",
+  "demo_diagnostic": "sk085.ino:2:5: error: expected unqualified-id before 'new'",
+  "sha256": "ab39ac73ff51e21a8de46abe2e14a3071530c3e7266a2e646303439b29321dbd",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

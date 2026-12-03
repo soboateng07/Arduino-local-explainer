@@ -1,0 +1,10 @@
+component,version,how_to_read_it,recorded_on,recorded_by
+Station laptop OS,CHECK,Settings or 'uname -a' or 'winver',,
+Python,CHECK,python --version,,
+arduino-cli,CHECK,arduino-cli version (freeze one version at G1 for the whole study),,
+arduino:avr core,CHECK,arduino-cli core list,,
+Board USB chip,CHECK,Read the chip near the USB socket (ATmega16U2 or CH340),,
+CH340 driver (if needed),CHECK,Device Manager driver details (Windows),,
+Ollama,CHECK,ollama --version,,
+Model tag and digest,CHECK,ollama list,,
+Station build tag,CHECK,git describe --tags,,

@@ -1,0 +1,13 @@
+{
+  "id": "sk015",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "temperature",
+  "file": "sk015.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk015.ino:5:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "4faa509c013e1b982f378b0d50b7748c5a23d5b0ac3a97ab5cf41882cc3a1031",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

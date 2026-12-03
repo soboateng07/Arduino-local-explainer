@@ -1,0 +1,13 @@
+{
+  "id": "sk030",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "button_led",
+  "file": "sk030.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:button_led",
+  "demo_diagnostic": "sk030.ino:6:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "e9c1689ca6d428e2e874a6cc31839bdc3caf1b755a15af10c1f801346981133a",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

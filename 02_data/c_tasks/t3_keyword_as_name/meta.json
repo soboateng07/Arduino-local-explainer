@@ -1,0 +1,12 @@
+{
+  "id": "t3_keyword_as_name",
+  "kind": "c",
+  "category": "I",
+  "error_type": "using a keyword as a name",
+  "file": "main.c",
+  "fix_file": "fix.c",
+  "expected_output": "10\n",
+  "sha256": "c5e85bd2d15ac0c2fcd8f1dd546e15c86186d2b41673c6f9c6baad6c3499ab0e",
+  "board": null,
+  "source": "Rebuilt from Santos & Becker (2024), section 3.2"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sk018",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "lib_api",
+  "base": "pot_servo",
+  "file": "sk018.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk018.ino:9:11: error: 'class Servo' has no member named 'connect'",
+  "sha256": "217472acbdb737d50c7a14abf4503752b5d61d60b01727061af7915fdcec2aaf",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

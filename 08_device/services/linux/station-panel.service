@@ -1,0 +1,15 @@
+# systemd user unit: starts Ollama checks and the feedback panel at login.
+# CHECK: the panel is the team's own build (month 2). Point ExecStart at its start script.
+[Unit]
+Description=Station feedback panel
+After=station-health.service
+
+[Service]
+WorkingDirectory=%h/arduino-local-explainer
+ExecStartPre=/usr/bin/env bash -c 'curl -sf http://localhost:11434/api/tags >/dev/null'
+ExecStart=%h/arduino-local-explainer/.venv/bin/python 08_device/station/panel_start.py --station ST1
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

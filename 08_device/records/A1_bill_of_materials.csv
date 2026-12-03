@@ -1,0 +1,7 @@
+item,exact_model,qty,purpose,quote_ghs,supplier,date_checked,usb_chip_seen,notes
+Arduino Uno R3 starter kit,Uno R3 (ATmega328P) with USB cable and breadboard,2,Board for each station (FQBN arduino:avr:uno),,,,,CHECK: quote. Write the USB chip printed near the USB socket (ATmega16U2 or CH340)
+Spare Uno R3 board,Uno R3 (ATmega328P),1,Swap-in if a board fails during sessions,,,,,CHECK: quote
+USB A to B cable (data),1 m data cable,2,Spare cables. Charge-only cables do not upload,,,,,CHECK: quote
+USB power meter (optional),Inline USB meter showing V A Wh,1,Energy per session for the cost table,,,,,CHECK: quote. Skip if laptop telemetry is used
+Extension socket with surge guard,4-way,1,Bench and lab power,,,,,CHECK: quote. Lab mains only. Students never open mains equipment
+Station laptops (existing),Lab laptops,2,Run arduino-cli and Ollama and the panel,0,Department,,,CHECK: model and RAM and CPU (AVX2) for each laptop

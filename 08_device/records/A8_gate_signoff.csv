@@ -1,0 +1,6 @@
+gate,meaning,evidence,target_month,date_signed,signed_by_supervisor,notes
+G0,Parts approved,A1 quotes and budget line,1,,,
+G1,Bench pass,T-F1 T-F2 T-P1 T-S1 T-S2 passed and versions.csv filled,2,,,
+G2,Alpha pass,Three bench days with the five standard tests and the load test passed,2,,,
+G3,Field start,HuSSREC approval and Department letter and course permission held and build frozen,3,,,
+G4,Beta pass,Shakedown and pilot of five done with no open S1 defect,3,,,

@@ -1,0 +1,12 @@
+{
+  "id": "t4_missing_parameter",
+  "kind": "c",
+  "category": "I",
+  "error_type": "missing parameter",
+  "file": "main.c",
+  "fix_file": "fix.c",
+  "expected_output": "100.0\n",
+  "sha256": "ca577aef06cc2dbba0c8466f101aec8b04250e4210051dc2eb8b9c0e1ea88798",
+  "board": null,
+  "source": "Rebuilt from Santos & Becker (2024), section 3.2"
+}

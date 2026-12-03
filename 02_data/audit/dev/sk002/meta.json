@@ -1,0 +1,13 @@
+{
+  "id": "sk002",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "temperature",
+  "file": "sk002.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:temperature",
+  "demo_diagnostic": "sk002.ino:5:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "534da6c561450332da5135b8712dc6a54b5dc5e7a4d391f12a0296e030681698",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

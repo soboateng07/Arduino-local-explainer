@@ -1,0 +1,14 @@
+id,section,text,type,options,required,attention_key,critical
+consent1,Consent,I am a first-year student in this lab and I am 18 years or older.,checkbox,ticked=1,yes (end survey if unticked),,yes
+consent2,Consent,I have read the information above and I understand what the session involves.,checkbox,ticked=1,yes (end survey if unticked),,yes
+consent3,Consent,I understand that taking part is voluntary and that I may stop at any time without giving a reason.,checkbox,ticked=1,yes (end survey if unticked),,yes
+consent4,Consent,I understand that my records are anonymous and that published results report them only in summary form.,checkbox,ticked=1,yes (end survey if unticked),,yes
+consent5,Consent,I agree to take part in this study.,checkbox,ticked=1,yes (end survey if unticked),,yes
+share6,Consent,Optional: I agree that my anonymised records may be shared with approved researchers through a controlled-access research data archive.,checkbox,ticked=1,no,,no
+exp_band,A About you,"Before this course, how much programming experience did you have?",single,1 None | 2 0 to 3 months | 3 More than 3 months,yes,,yes
+q_easy,B-G After each sketch (shown six times),The message was easy to understand,likert5,1 Strongly disagree | 2 Disagree | 3 Neutral | 4 Agree | 5 Strongly agree,yes,,yes
+q_understand,B-G After each sketch (shown six times),The message helped me understand what was wrong with the code,likert5,1 Strongly disagree | 2 Disagree | 3 Neutral | 4 Agree | 5 Strongly agree,yes,,yes
+q_fix,B-G After each sketch (shown six times),The message helped me fix the code,likert5,1 Strongly disagree | 2 Disagree | 3 Neutral | 4 Agree | 5 Strongly agree,yes,,yes
+q_useful,B-G After each sketch (shown six times),The message was useful for fixing the problem,likert5,1 Strongly disagree | 2 Disagree | 3 Neutral | 4 Agree | 5 Strongly agree,yes,,yes
+attention_q,D After sketch 3 only,"To show you are reading, please tick Disagree for this statement",likert5,1 Strongly disagree | 2 Disagree | 3 Neutral | 4 Agree | 5 Strongly agree,yes,2,no
+length,B-G After each sketch,The length of the message was,single5,1 Way too short | 2 Too short | 3 Just right | 4 Too long | 5 Way too long,yes,,no

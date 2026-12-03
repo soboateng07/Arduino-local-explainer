@@ -1,0 +1,13 @@
+{
+  "fqbn": "arduino:avr:uno",
+  "core_version": "CHECK",
+  "installed_libraries": [
+    "Servo"
+  ],
+  "board_pins": "Uno R3: digital 0-13, analog A0-A5, PWM 3 5 6 9 10 11, one hardware serial (Serial)",
+  "pin_sheet": {
+    "BUTTON_PIN": 2,
+    "LED_PIN": 13
+  },
+  "libraries_used": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sk080",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "lib_header",
+  "base": "pot_servo",
+  "file": "sk080.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk080.ino:1:10: fatal error: Sevro.h: No such file or directory",
+  "sha256": "078a7dab0862ea911d706361fb0b78554a97e6e84ce493c984dfa715375f1052",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

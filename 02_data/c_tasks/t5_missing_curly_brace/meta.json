@@ -1,0 +1,12 @@
+{
+  "id": "t5_missing_curly_brace",
+  "kind": "c",
+  "category": "I",
+  "error_type": "missing curly brace",
+  "file": "main.c",
+  "fix_file": "fix.c",
+  "expected_output": "49\n",
+  "sha256": "9937302eccbf8264262fb9530e7c8949a90b4f64635a3e2c96de2316879d9e45",
+  "board": null,
+  "source": "Rebuilt from Santos & Becker (2024), section 3.2"
+}

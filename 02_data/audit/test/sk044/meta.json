@@ -1,0 +1,13 @@
+{
+  "id": "sk044",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "serial1",
+  "base": "traffic",
+  "file": "sk044.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:traffic",
+  "demo_diagnostic": "sk044.ino:10:3: error: 'Serial1' was not declared in this scope",
+  "sha256": "d3a7ffc473a8f949e316a7adaac9f3bcf61d984bd80da38d5c0f9100da23fb1d",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "sk063",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "lib_header",
+  "base": "servo_sweep",
+  "file": "sk063.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:servo_sweep",
+  "demo_diagnostic": "sk063.ino:1:10: fatal error: Sevro.h: No such file or directory",
+  "sha256": "e4dd3b3b985f140a76bbed148499ec0b8ce692bf8240a5525d5ae3709ec4594d",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

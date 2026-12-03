@@ -1,0 +1,13 @@
+{
+  "id": "sk026",
+  "kind": "arduino",
+  "category": "I",
+  "error_type": "open_brace",
+  "base": "pot_servo",
+  "file": "sk026.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:pot_servo",
+  "demo_diagnostic": "sk026.ino:15:3: error: expected initializer before 'reading'",
+  "sha256": "42a9895d0d687466649fce763d491f18d269319de4b8807ce5f0c9ad1d65cf59",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}

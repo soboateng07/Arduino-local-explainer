@@ -1,0 +1,13 @@
+{
+  "id": "sk053",
+  "kind": "arduino",
+  "category": "B",
+  "error_type": "builtin_tx",
+  "base": "buzzer",
+  "file": "sk053.ino",
+  "fix_file": "fix.ino.txt",
+  "expected_serial": "OK:buzzer",
+  "demo_diagnostic": "sk053.ino:5:11: error: 'LED_BUILTIN_TX' was not declared in this scope",
+  "sha256": "08bbb933d403fc4fdd14aed04a5637193816196017cd93334595148311b8f53b",
+  "source": "Team-written base sketch (CC0) with one injected error"
+}
